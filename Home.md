@@ -11,3 +11,10 @@ The purpose of this lab was to introduce us to working with Python code, which i
 
 The goal of this lab was to utilize Python to read a 'txt' file, print included text, and close the file. Another goal was to print the string of text in the code backward. The first part was done by prompting the user to enter which file they wanted to open, reading the selected file, and then closing the file this was followed by printing the file's contents. For the second part of this lab we manually added text to our code that was to be printed in reverse and printed it to check the outputs.
 
+## Conclusion 
+
+This lab helped familiarize us with a few of Pythons basic commands. We used them to open, read, and analyze txt files, as well as manipulating entered text to print out backwards. Part of this lab was also working in a Jupyter notebook and importing downloaded data as well. The most difficult part of this lab for me was to open the text file to be read by the program
+
+Python is well used within industry for a variety of applications. A few applications for Python include web development, data analysis, and automation. However, it is important to understand the basics of coding for several reasons. Knowing the 'blocks' that code work with is valuable because it helps you to understand the process behind coding and analyze the possible capabilities of different programs. 
+
+
